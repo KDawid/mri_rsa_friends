@@ -1,0 +1,19 @@
+name: friends-mri
+channels:
+  - defaults
+dependencies:
+  - matplotlib
+  - scikit-learn
+  - scikit-image
+  - scipy
+  - ipykernel
+  - pip
+  - numpy
+  - openpyxl
+  - nibabel
+  - jupyterlab
+  - nilearn
+  - python=3.11
+  - h5py
+  - pandas
+prefix: C:\Users\kdawi\.conda\envs\friends-mri
